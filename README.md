@@ -27,6 +27,7 @@ Hi🃏! I'm Hugo Tárrega, a software engineer that loves hardware. I'm always t
 ### Misc
 
 - [static-web](https://github.com/htarrega/static-web) - A simple static landing page to introduce myself.
+- [Conceptos](https://htarrega.me/conceptos/) - A visual glossary of words worth knowing so you can ask your AI for exactly what you want: narrative, design and software concepts, with a new concept every day.
 
 ## Contact Information
 
